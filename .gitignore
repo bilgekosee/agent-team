@@ -1,0 +1,7 @@
+.venv
+.env
+__pycache__
+baslat.command
+_yedek_bolum3
+server.log
+yazilar
